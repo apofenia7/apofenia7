@@ -1,20 +1,15 @@
 # apofenia7/apofenia7
 
 Repositório de perfil do GitHub. Contém um `README.md` e as imagens em `assets/`.
-Não é o spine (`~/APF`) nem um produto — não adicione build, CI, framework ou
+Não é um produto — não adicione build, CI, framework ou
 documentação de arquitetura aqui.
 
 ## Invariantes
 
-- **Nomes.** O card mostra a marca guarda-chuva, não o app. A marca pública de
-  saúde é **Alternamente** (`alternamentesaude.com`). **Práxis** é o app clínico
-  dentro dela, extraído para o repo `alternamente-praxis` em 18/07/2026 — não é
-  marca descontinuada, é outra camada. Por isso o card diz Alternamente e não
-  "Práxis Care": o visitante do perfil chega pela marca, não pelo app. No
-  registro, Práxis aparece só como nome + estado, marcado "inside Alternamente".
+- **Nomes.** O perfil mostra só o que é do autor. Em texto público ele aparece
+  como «médico». Clínica e sistemas clínicos não entram aqui.
 - **Este repo não é fonte de verdade sobre o ecossistema.** Os protocolos
-  transversais vivem em `claude-home-config/protocolos/`. Não replique doutrina
-  aqui; linke ou nada.
+  transversais vivem fora daqui. Não replique doutrina.
 - **Sem conteúdo de fachada.** Nenhum título, card ou seção sem destino ou texto
   real. Seção vazia sai da página; volta quando houver o que mostrar.
 - **Links.** Todo projeto com destino público linka do próprio card. Os privados
@@ -24,9 +19,7 @@ documentação de arquitetura aqui.
 
 - O topo é a **Pl. 0 — le Fou**: a figura (silhueta do avatar no ar, asas de
   mariposa, a luz, o globo das capas le Fou Records) com a camada de anotação em
-  magenta `#d4007a`. O texto público usa *le Fou* e "a figura do avatar, no ar",
-  não "o louco" nem "a queda": o perfil linka a clínica, e essas palavras ao lado
-  de apofenia leem como estigma ou romantização. Decisão de Mateus, 25/10/2026.
+  magenta `#d4007a`. O texto público usa *le Fou* e "a figura do avatar, no ar".
 - **"The test"** é o registro dos sistemas na régua de 7 estados (proposed →
   generated → verified → integrated → deployed → observed → operable). Estado
   muda só com evidência e com data. Sistemas privados: nome + estado, sem link,
@@ -62,6 +55,5 @@ escolhe a prancha clara ou escura; escreva `<picture>`/`<source>` numa linha só
 
 O link "website" aponta para `mateusabreu.vercel.app`, o endereço canônico que o
 próprio site declara (o antigo `mateus-site-ebon.vercel.app` redireciona para
-ele). Ainda é subdomínio autogerado ao lado de dois domínios próprios
-(`apofenia.art`, `alternamentesaude.com`). Substituir quando houver domínio
+ele). Ainda é subdomínio autogerado ao lado de domínio próprio. Substituir quando houver domínio
 próprio para o site pessoal.
