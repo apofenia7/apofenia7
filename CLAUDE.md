@@ -20,13 +20,19 @@ documentação de arquitetura aqui.
 - O topo é a **Pl. 0 — le Fou**: a figura (silhueta do avatar no ar, asas de
   mariposa, a luz, o globo das capas le Fou Records) com a camada de anotação em
   magenta `#d4007a`. O texto público usa *le Fou* e "a figura do avatar, no ar".
-- **"The test"** é o registro dos sistemas na régua de 7 estados (proposed →
+- **"What is running"** é o registro dos sistemas na régua de 7 estados (proposed →
   generated → verified → integrated → deployed → observed → operable). Estado
   muda só com evidência e com data. Sistemas privados: nome + estado, sem link,
   sem descrição. Os estados de 25/10/2026 foram confirmados por Mateus.
 - Para mudar um estado: troque `scale-N.svg` e o rótulo `N/7 · estágio` da
   linha, e atualize a data em "AS OF". Os `scale-1…7.svg` já existem.
 - le Fou Records é selo **em preparação**: não escrever que está lançado.
+
+## Pl. 1 (desde 29/12/2026)
+
+- A Pl. 1 mostra o campo 10, sem linha plantada. Ao mudar o método ou os
+  pontos, refaça a pergunta, a figura da resposta e a contagem de 451 em 999.
+- Música e arte ficam em seções separadas.
 
 ## Imagens
 
