@@ -1,80 +1,85 @@
-<!-- Pl. 0 · rev B · 2026-12-29. Assets in ./assets/plate0 are generated; states in the ledger are set by the owner and only move with evidence. -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/plate0/pl0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/plate0/pl0-light.svg"><img src="./assets/plate0/pl0-light.svg" width="100%" alt="Plate 0, le Fou: a human silhouette floating on its back beneath a pair of moth wings drawn in glitch calligraphy; a small light with an orbit above; a flattened wireframe globe below. Numbered callouts: 1 a luz, 2 psykhé, 3 le Fou, 4 o mundo, 5 apofenia."></picture>
 
-<h1 align="center">mateus</h1>
+<h1 align="center">Mateus Abreu</h1>
 
 <p align="center"><em>Apophenia, with a method: see the pattern, then test it.</em></p>
 
-<p align="center"><a href="https://mateusabreu.vercel.app">website&nbsp;↗</a> &nbsp;·&nbsp; <a href="https://apofenia.art">apofenia&nbsp;↗</a></p>
+<p align="center"><a href="https://apofenia7.github.io/o-teste/"><b>O teste ↗</b></a> &nbsp;·&nbsp; <a href="https://apofenia7.github.io/fio-de-sal/"><b>Fio de Sal ↗</b></a> &nbsp;·&nbsp; <a href="https://apofenia7.github.io/le-fou/"><b>le Fou ↗</b></a></p>
 
-## Do you see a line?
-
-<sub>PL. 1 · THE TEST, IN PRACTICE</sub>
+## Pl. 1 · Do you see a line?
 
 Pick four or more dots that seem to line up. Would you bet someone put them there on purpose?
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/plate1/field-dark.svg"><img src="./assets/plate1/field-light.svg" width="406" alt="Forty-four points in a square. Look for a straight line."></picture></p>
+<p align="center"><a href="https://apofenia7.github.io/o-teste/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/plate1/field-dark.svg"><img src="./assets/plate1/field-light.svg" width="406" alt="Forty-four dots in a square. Which ones seem to line up?"></picture></a></p>
+
+<p align="center"><a href="https://apofenia7.github.io/o-teste/"><b>Test your line ↗</b></a></p>
 
 <details>
 <summary><b>Reveal the strongest alignment</b></summary>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/plate1/answer-dark.svg"><img src="./assets/plate1/answer-light.svg" width="406" alt="Five circled points form a rising diagonal, from just below the centre towards the upper right."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/plate1/answer-dark.svg"><img src="./assets/plate1/answer-light.svg" width="406" alt="Five circled dots form a rising diagonal from just below the centre to the upper right."></picture></p>
 
-**Five dots line up.** The field was generated without planting a line.
+**Five dots fit inside the highlighted strip.** The opening field was generated without planting a line.
 
-Give chance the same freedom to look. In **451 of 999** other random fields, a search across pairs of dots and three strip widths found an alignment at least as strong.
+The search compares pairs of dots at three strip widths. In **451 of 999** other simulated fields, the same search found an alignment at least as strong.
 
 The line is visible. Its presence alone tells us little about intent.
 
-<sub>Field 10 · A visual experiment built with AI assistance. The comparison measures alignments in simulated fields.</sub>
+<sub>Field 10 · Visual experiment built with AI assistance.</sub>
 
 </details>
 
-## What is running
+## Pl. 2 · One song, two recordings
 
-<sub>WHAT RUNS · AS OF 2026-10-25 · STATES ARE SELF-REPORTED AND ONLY MOVE WITH EVIDENCE</sub>
+A filmmaker wants to use *Fio de Sal*, a fictional song, in a short film. The folder contains a composition sheet covering both recordings and a document for the studio recording in Brazil. Then the filmmaker chooses the live version.
 
-<table>
-<tr><th align="left">system · evidence</th><th align="left">state</th></tr>
-<tr><td><img src="./assets/plate0/tile-mos.svg" width="44" align="left" alt="Grey dot grid with filled squares and one magenta square"><code>01</code>&nbsp; <b>Mateus OS</b><br><sub>private</sub></td><td><img src="./assets/plate0/scale-7.svg" width="96" alt="7 of 7 · operable"><br><sub>7/7&nbsp;·&nbsp;operable</sub></td></tr>
-<tr><td><img src="./assets/plate0/tile-site.svg" width="44" align="left" alt="Concentric grey rings around a magenta dot"><code>02</code>&nbsp; <b>Website</b><br><sub>mateusabreu.vercel.app · <a href="https://mateusabreu.vercel.app">live&nbsp;↗</a></sub></td><td><img src="./assets/plate0/scale-5.svg" width="96" alt="5 of 7 · deployed"><br><sub>5/7&nbsp;·&nbsp;deployed</sub></td></tr>
-<tr><td><img src="./assets/plate0/tile-apofenia.svg" width="44" align="left" alt="Grey Voronoi cells with one magenta seed"><code>03</code>&nbsp; <b>Apofenia · site</b><br><sub>apofenia.art · <a href="https://apofenia.art">live&nbsp;↗</a></sub></td><td><img src="./assets/plate0/scale-5.svg" width="96" alt="5 of 7 · deployed"><br><sub>5/7&nbsp;·&nbsp;deployed</sub></td></tr>
-<tr><td><img src="./assets/plate0/tile-apfos.svg" width="44" align="left" alt="Diagonal grey hatch around a registration mark with a magenta centre"><code>04</code>&nbsp; <b>apofenia-os</b><br><sub>private</sub></td><td><img src="./assets/plate0/scale-3.svg" width="96" alt="3 of 7 · verified"><br><sub>3/7&nbsp;·&nbsp;verified</sub></td></tr>
-<tr><td><img src="./assets/plate0/tile-radar.svg" width="44" align="left" alt="Radar quadrant with grey arcs, a dotted sweep and a magenta blip"><code>05</code>&nbsp; <b>Apofenia Radar</b><br><sub>private</sub></td><td><img src="./assets/plate0/scale-3.svg" width="96" alt="3 of 7 · verified"><br><sub>3/7&nbsp;·&nbsp;verified</sub></td></tr>
-<tr><td><img src="./assets/plate0/tile-lefou.svg" width="44" align="left" alt="Flattened wireframe globe with a magenta light above"><code>06</code>&nbsp; <b>le Fou Records</b><br><sub>label in preparation · covers&nbsp;↓</sub></td><td><img src="./assets/plate0/scale-2.svg" width="96" alt="2 of 7 · generated"><br><sub>2/7&nbsp;·&nbsp;generated</sub></td></tr>
-</table>
+<p align="center"><a href="https://apofenia7.github.io/fio-de-sal/"><img src="./assets/plate2/fio-de-sal.svg" width="580" alt="Two Fio de Sal labels show the same composition O-07. The pink studio recording is marked F-01 and the cyan live recording F-02."></a></p>
 
-<sub>SCALE — proposed → generated → verified → integrated → deployed → observed → operable &nbsp;·&nbsp; filled: reached &nbsp;·&nbsp; marked: current &nbsp;·&nbsp; outline: not yet &nbsp;·&nbsp; private systems are named, not linked: some of this work lives in private repositories by design.</sub>
-
-### le Fou Records <sub>· in preparation</sub>
-
-The globe on Pl. 0 comes from these covers. At thumbnail size, which survives longer, the lettering or the globe?
-
-<p><img src="./assets/plate0/lefou-magenta.jpg" width="31%" alt="le Fou Records cover study, magenta variant: glitch calligraphy over a flattened wireframe globe, halftone and technical marks on white."> &nbsp;<img src="./assets/plate0/lefou-cyan.jpg" width="31%" alt="le Fou Records cover study, cyan variant."> &nbsp;<img src="./assets/plate0/lefou-mono.jpg" width="31%" alt="le Fou Records cover study, monochrome variant."></p>
-
-<sub>COVER STUDIES · MAGENTA / CYAN / MONO · 2/7 GENERATED</sub>
-
-### Music rights <sub>· Apofenia</sub>
-
-An explainer in Portuguese on what a catalogue owner holds, where the money comes from, and what changes when selling, assigning or licensing. [Read the guide ↗](https://apofenia.art/pages/music-rights)
-
-### Art <sub>· Apofenia</sub>
-
-Original art and authored jewellery, in Belo Horizonte. [Visit apofenia.art ↗](https://apofenia.art)
+<p align="center"><a href="https://apofenia7.github.io/fio-de-sal/"><b>Change the recording ↗</b></a></p>
 
 <details>
-<summary><strong>Pl. 0</strong> · Five notes on the figure</summary>
+<summary><b>Which document is missing?</b></summary>
 
-1. ***a luz*** — flying insects, moths included, don't fly at the light: they turn their backs to it, as if it were the sky, and over a lamp they flip and dive.<sup>1</sup>
-2. ***psykhé*** (ψυχή) — Greek for soul and mind; also, butterfly or moth.<sup>2</sup>
-3. ***le Fou*** — the figure from my avatar, mid-air. In tarot, the card without a number, often read as the beginning; in chess, the piece that moves on the diagonal.
-4. ***o mundo*** — card XXI. In the 15th-century Visconti-Sforza deck, The World is a globe with a city inside.<sup>3</sup>
-5. ***apofenia*** — seeing meaningful connections between unrelated things; a term from psychiatry.<sup>4</sup> The method is to see the pattern and then test it. The test is above.
+The composition stays the same. The live recording needs its own document, F-02. The studio document, F-01, identifies a different recording.
 
-<sub>¹ Fabian et al., “Why flying insects gather at artificial light,” <i>Nature Communications</i> 15 (2024). ² Liddell–Scott–Jones, ψυχή; Aristotle, <i>History of Animals</i> 551a. ³ Visconti-Sforza tarot, Accademia Carrara, Bergamo. ⁴ K. Conrad, <i>Die beginnende Schizophrenie</i> (1958).</sub>
+**One more change.** Choose the studio recording again and switch to worldwide screenings. F-01 mentions Brazil only. What territory still needs review?
+
+<sub>Fictional case · Matching the documents is one step in a rights review.</sub>
 
 </details>
 
-<br>
+## le Fou Records · Cover studies
+
+The globe on Pl. 0 comes from the cover on the left. Where does the figure touch it in the new drawing?
+
+<p align="center"><a href="https://apofenia7.github.io/le-fou/"><img src="./assets/plate0/lefou-cyan.jpg" width="48%" alt="Ciano. Heavy black marks and cyan dots gather over a flattened wireframe globe."></a> <a href="https://apofenia7.github.io/le-fou/"><img src="./assets/plate3/voo-ii.jpg" width="48%" alt="Voo II. A white chalk wing rises to the right above a figure balancing on a globe."></a></p>
+
+<p align="center"><sub>Ciano &nbsp; / &nbsp; Voo II</sub></p>
+
+For the thumbnails I chose *Pulso II*. Two brushstrokes carry the shape of the wing and the curve of the globe.
+
+<p align="center"><a href="https://apofenia7.github.io/le-fou/#96"><img src="./assets/plate3/pulso-ii.jpg" width="96" alt="Pulso II at 96 pixels. A dark wing and a curved brushstroke at the base of a globe on ivory."></a> &nbsp; <a href="https://apofenia7.github.io/le-fou/#48"><img src="./assets/plate3/pulso-ii.jpg" width="48" alt="The same Pulso II cover at 48 pixels."></a><br><sub>Pulso II · 96 px / 48 px</sub></p>
+
+<p align="center"><a href="https://apofenia7.github.io/le-fou/"><b>Compare the covers ↗</b></a><br><sub>Voo II and Pulso II were made with AI assistance. Label in preparation.</sub></p>
+
+## Apofenia
+
+I co-founded Apofenia. I curate art and represent rights holders in negotiations over Brazilian music catalogues. [My role at Apofenia ↗](https://mateusabreu.vercel.app/apofenia.html)
+
+- [Music rights](https://apofenia.art/pages/music-rights) · A guide to compositions, recordings and the choices open to a catalogue owner.
+- [Sem título (Lucidez Difusa)](https://apofenia.art/products/sem-titulo-lucidez-difusa) · A work by Helô Sanvoy. Compare the three views with the dimensions on its catalogue page.
+
+[Essays and projects ↗](https://mateusabreu.vercel.app) · [Apofenia ↗](https://apofenia.art)
+
+<details>
+<summary>Pl. 0 · Five notes on the figure</summary>
+
+1. *a luz* · The small light above the wings.
+2. *psykhé* · A pair of moth wings drawn in broken strokes.
+3. *le Fou* · The figure from my avatar, suspended in mid-air.
+4. *o mundo* · The wireframe globe from the cover studies.
+5. *apofenia* · A cluster of dots. The eye starts joining them.
+
+</details>
 
 <p align="center"><em>perceber é o início. &nbsp; decidir é o meio. &nbsp; construir é o método. &nbsp; valor é o propósito.</em></p>
