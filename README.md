@@ -71,14 +71,43 @@ I co-founded Apofenia. I curate art and represent rights holders in negotiations
 
 [Essays and projects ↗](https://mateusabreu.vercel.app) · [Apofenia ↗](https://apofenia.art)
 
-<details>
-<summary>Pl. 0 · Five notes on the figure</summary>
+## Work in progress
 
-1. *a luz* · The small light above the wings.
-2. *psykhé* · A pair of moth wings drawn in broken strokes.
-3. *le Fou* · The figure from my avatar, suspended in mid-air.
-4. *o mundo* · The wireframe globe from the cover studies.
-5. *apofenia* · A cluster of dots. The eye starts joining them.
+<sub>31 DEC 2026 &nbsp;·&nbsp; Project stages · The pink dot marks the current stage.</sub>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://apofenia7.github.io/o-teste/"><strong>O teste ↗</strong></a><br><sub>Visual experiment</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://apofenia7.github.io/fio-de-sal/"><strong>Fio de Sal ↗</strong></a><br><sub>Music rights exercise</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://apofenia7.github.io/le-fou/"><strong>le Fou Records ↗</strong></a><br><sub>Label in preparation · Cover studies online</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://apofenia.art"><strong>Apofenia ↗</strong></a><br><sub>Art and music catalogues · Website</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app"><strong>Mateus Abreu ↗</strong></a><br><sub>Essays and projects · Website</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+</table>
+
+<sub>Idea → Draft → Tested → Integrated → Live → Observed in use → Maintained</sub>
+
+## Pl. 0 · Five notes on the figure
+
+1. ***a luz*** · A moth can turn its back to a lamp as if the lamp were the sky. That turn can trap it in orbit.
+2. ***psykhé*** (ψυχή) · In ancient Greek, the word for soul could also mean butterfly or moth. Here it has wings.
+3. ***le Fou*** · The Fool in tarot. In chess, the French call the bishop *le fou*. It moves diagonally.
+4. ***o mundo*** · The World. On the Visconti-Sforza card, a walled city fits inside a circle. Here the globe hangs below the figure.
+5. ***apofenia*** · Seeing a meaningful connection in random events. In *O teste*, the eye draws a line before the hand does.
+
+***ócio*** · Latin *otium*. Time free from obligation.<br>
+***negócio*** · Latin *negotium*. Business, literally the negation of *otium*.
+
+<p align="center"><em>Quanto ócio um bom negócio me devolve?</em></p>
+
+<details>
+<summary>Notes and sources</summary>
+
+- *a luz* · Fabian et al., [Why flying insects gather at artificial light](https://www.nature.com/articles/s41467-024-44785-3), 2024.
+- *psykhé* · Liddell, Scott and Jones, [ψυχή](https://folio3.furman.edu/lsj/?urn=urn%3Acite2%3Ahmt%3Alsj.chicago_md%3An115887), VI.
+- *le Fou* · Larousse, [fou](https://www.larousse.fr/dictionnaires/college/fou/16995).
+- *o mundo* · [The World in fifteenth-century tarot](https://tarot-heritage.com/from-trionfi-to-majorarcana/il-mondo-le-monde-the-world/).
+- *apofenia* · [Dicionário Priberam](https://dicionario.priberam.org/apofenia).
+- *ócio* and *negócio* · Lewis and Short, [otium](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n33211/) and [negotium](https://www.alatius.com/ls/index.php?l=negotii).
 
 </details>
 
