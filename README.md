@@ -73,18 +73,175 @@ I co-founded Apofenia. I curate art and represent rights holders in negotiations
 
 ## Work in progress
 
-<sub>31 DEC 2026 &nbsp;·&nbsp; Project stages · The pink dot marks the current stage.</sub>
+<sub>31 DEC 2026 &nbsp;·&nbsp; 88 projects, studies and tools across 9 areas. Pink marks the latest milestone. Expand each area to see more.</sub>
 
 <table>
 <tr><th align="left">Project</th><th align="left">Stage</th></tr>
-<tr><td><a href="https://apofenia7.github.io/o-teste/"><strong>O teste ↗</strong></a><br><sub>Visual experiment</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
-<tr><td><a href="https://apofenia7.github.io/fio-de-sal/"><strong>Fio de Sal ↗</strong></a><br><sub>Music rights exercise</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
-<tr><td><a href="https://apofenia7.github.io/le-fou/"><strong>le Fou Records ↗</strong></a><br><sub>Label in preparation · Cover studies online</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
-<tr><td><a href="https://apofenia.art"><strong>Apofenia ↗</strong></a><br><sub>Art and music catalogues · Website</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
-<tr><td><a href="https://mateusabreu.vercel.app"><strong>Mateus Abreu ↗</strong></a><br><sub>Essays and projects · Website</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://github.com/Sintaxe777"><strong>S1ntaxis ↗</strong></a><br><sub>An independent lab for perception and music. Two experiments are online.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://apofenia7.github.io/o-teste/"><strong>O teste ↗</strong></a><br><sub>Spot a line among 44 dots. See how often chance matches it in 999 simulations.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://apofenia7.github.io/fio-de-sal/"><strong>Fio de Sal ↗</strong></a><br><sub>Switch recordings and territories to see which document is missing.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://github.com/Sintaxe777"><strong>O avesso da capa ↗</strong></a><br><sub>Whose names connect two Brazilian records? The project is in development.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><a href="https://github.com/Sintaxe777"><strong>Viveiro ↗</strong></a><br><sub>Can a seed bring back a sound? An instrument in development.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><a href="https://apofenia7.github.io/le-fou/"><strong>le Fou Records ↗</strong></a><br><sub>A record label in development. Five cover studies are online, with a 48 px comparison.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://apofenia.art"><strong>Apofenia ↗</strong></a><br><sub>Art and music catalogues. The shop and a guide for rights holders are online.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/"><strong>Mateus Abreu ↗</strong></a><br><sub>Essays, photographs and tools. The site now includes a notebook.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
 </table>
 
+<details>
+<summary><strong>Visual research &amp; writing</strong> · 8</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><strong>Quantas linhas você procurou?</strong><br><sub>A companion to O teste. The simulation was reproduced for the draft.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>O traço muda seu palpite?</strong><br><sub>Does drawing a line change a guess? A first comparison used model responses.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>O gráfico que sobrou</strong><br><sub>A workshop on selection bias, built around 24 fictional clubs.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Conferir sentido</strong><br><sub>A meaning check for rewritten text. The pilot used 16 synthetic pairs.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/caderno.html"><strong>Caderno ↗</strong></a><br><sub>Short notes on time, images and choices. The first entries are online.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/ensaio-01.html"><strong>Ensaios de medicina ↗</strong></a><br><sub>Writing on interpretation in medicine. The first draft is available to read.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>A Carta</strong><br><sub>A newsletter concept with a draft sign-up process.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/medicina.html"><strong>Formação e ensino ↗</strong></a><br><sub>My teaching period ended. I continue to study applied philosophy.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Music &amp; audio tools</strong> · 7</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><strong>Laboratório de áudio</strong><br><sub>An audio lab for instruments and effects, now at the bench-testing stage.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Transient Sculptor</strong><br><sub>An effect for shaping the attack of a sound. Tested across sample rates.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>GRAFT</strong><br><sub>A browser prototype for exploring variations on a sound sample.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>AVESSO</strong><br><sub>Original music made in Ableton Live. A first listening test led to revisions.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>APOFENIA · estúdio</strong><br><sub>A sound palette for original recordings. The second kit is documented.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Pack Ableton Live</strong><br><sub>A collection of reusable Live resources. Planning is on hold.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea · on hold</sub></td></tr>
+<tr><td><strong>Produção por encomenda</strong><br><sub>A commissioned production service at the concept stage.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Art, objects &amp; cultural memory</strong> · 9</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://apofenia.art"><strong>Apofenia Arte ↗</strong></a><br><sub>Art curation. Visitors can compare images and dimensions online.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://apofenia.art"><strong>Joias e objetos ↗</strong></a><br><sub>Jewellery and objects selected for material and scale. The collection is online.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Jewellery studies</strong><br><sub>A jewellery collaboration in visual development. Fabrication is still open.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Apofenia Ateliê</strong><br><sub>A local prototype for exploring jewellery forms before fabrication.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Design em pedra</strong><br><sub>Studies for stone furniture and lighting. The first drawings are ready.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Apofenia Criação ↗</strong></a><br><sub>Visual projects and films. Exhibition material is in preparation.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Documentary study</strong><br><sub>A documentary idea about the history of mental health in Brazil.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+<tr><td><strong>Fototeca</strong><br><sub>A proposal to find Brazilian photographs by author, place and date.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+<tr><td><strong>Artist representation</strong><br><sub>An early proposal for artist representation and licensing. Historical concept.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea · historical</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Rights, commerce &amp; tools</strong> · 11</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://apofenia.art/pages/music-rights"><strong>Catálogos musicais · guia ↗</strong></a><br><sub>A published guide for rights holders preparing for catalogue negotiations.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live · on hold</sub></td></tr>
+<tr><td><strong>Música &amp; IP</strong><br><sub>A preparation guide for catalogue owners. A separate prototype was checked locally.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Music publishing</strong><br><sub>A draft publishing project focused on the administration of compositions.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Rights acquisition study</strong><br><sub>Exploring how rights acquisition differs from representing a seller.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+<tr><td><a href="https://apofenia.art"><strong>Loja Apofenia ↗</strong></a><br><sub>The shop offers delivery and pickup. I tried its enquiry form on a phone.</sub></td><td><img src="./assets/plate0/dots-6.svg" width="110" alt="Stage 6 of 7"><br><sub>6/7 · observed in use</sub></td></tr>
+<tr><td><strong>Art enquiries</strong><br><sub>A pilot for following up on art enquiries and documenting sales.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Shop assistant</strong><br><sub>A shop assistant matches product questions to items in the catalogue.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Observatório</strong><br><sub>A private dashboard comparing campaign traffic and shop activity across sources.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Apofenia OS ↗</strong></a><br><sub>A workspace for art and music projects. An earlier version was deployed.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Apofenia Radar ↗</strong></a><br><sub>A research pilot that brings market references and open calls together.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><strong>A obra na parede</strong><br><sub>How would a work of art fit into a room? A first selection is ready.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Care &amp; clinical tools</strong> · 13</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://alternamentesaude.com/"><strong>Alternamente Saúde ↗</strong></a><br><sub>My work as a physician in mental health care. The service is active.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><a href="https://alternamentesaude.com/"><strong>Alternamente · website ↗</strong></a><br><sub>An introduction to the service and its team. The site runs on its own domain.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Practice operations</strong><br><sub>A draft operations manual and forms for coordinating everyday work.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Clinic Ops ↗</strong></a><br><sub>A scheduling prototype tested with fictional appointments.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Follow-up workflow</strong><br><sub>A draft workflow for understanding the time spent on follow-up messages.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Práxis ↗</strong></a><br><sub>A documentation prototype tested on fictional notes for professional review.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested · on hold</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Práxis Care ↗</strong></a><br><sub>A care map integrated into a prototype for simulated follow-up visits.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated · on hold</sub></td></tr>
+<tr><td><strong>Interpretation workbench</strong><br><sub>An exploratory workbench for reviewing interpretations of fictional cases.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Note template</strong><br><sub>A structured draft template. A fifth version served as a comparison point.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Reference library</strong><br><sub>A local reference search prototype links excerpts back to their sources.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Administrative tools</strong><br><sub>An adapter prototype for administrative workflows. No clinical use is claimed.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/medicina.html"><strong>Conteúdo e recursos de saúde ↗</strong></a><br><sub>A reading collection in development, with a public introduction to care.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Health, engineering &amp; law ↗</strong></a><br><sub>An interdisciplinary proposal linking health, law and engineering. On hold.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Software &amp; service prototypes</strong> · 10</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><strong>S1ntaxis · Ecossistema</strong><br><sub>A bilingual portfolio and service study. A local preview brings the work together.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>S1ntaxis Room</strong><br><sub>A private document room with guest access. A preview uses fictional files.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Pátio 3D</strong><br><sub>A dock queue simulator integrated with a mock warehouse system.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated · on hold</sub></td></tr>
+<tr><td><strong>Comprador</strong><br><sub>A tool for restocking a restaurant, tested with simulated orders.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested · on hold</sub></td></tr>
+<tr><td><strong>Ofício</strong><br><sub>Four service demos explore how a person reviews and signs off on an agent’s work.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Magic Touch</strong><br><sub>A prototype connects handwritten notes to the relevant moments in a recording.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Service models</strong><br><sub>A set of hypotheses about creative services and automation. On hold.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea · on hold</sub></td></tr>
+<tr><td><strong>Home maintenance</strong><br><sub>A home maintenance concept starting with preventive electrical checks.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea · historical</sub></td></tr>
+<tr><td><strong>Service design study</strong><br><sub>A service design study with a draft customer journey.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Agensi</strong><br><sub>An early idea for discovering and comparing agent capabilities.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Personal tools &amp; knowledge</strong> · 9</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Mateus OS ↗</strong></a><br><sub>Five local tools for decisions, writing, files, finances and projects.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Decision OS ↗</strong></a><br><sub>A local tool for comparing options and exporting a one-page decision record.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Sistema de Conteúdo ↗</strong></a><br><sub>A local writing tool for adapting a note to several formats.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Arquivo Vivo · arquivos ↗</strong></a><br><sub>A local tool that finds duplicate files while leaving the originals untouched.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Financeiro ↗</strong></a><br><sub>A local tool for keeping two sets of accounts separate.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>Quadro de processos ↗</strong></a><br><sub>A local board for tracking stages and next actions across projects.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><strong>Mateus Conhecimento</strong><br><sub>A working library that connects notes to their sources.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Mesa Unificada</strong><br><sub>A local desk for exercises and handoffs with an integrated activity monitor.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+<tr><td><strong>Mesa e Nexo</strong><br><sub>A read-only project overview with a scheduled sync for pending decisions.</sub></td><td><img src="./assets/plate0/dots-4.svg" width="110" alt="Stage 4 of 7"><br><sub>4/7 · integrated</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Agents, methods &amp; labs</strong> · 13</summary>
+
+<table>
+<tr><th align="left">Project</th><th align="left">Stage</th></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>My work system ↗</strong></a><br><sub>A shared record of decisions and handoffs between people and AI agents.</sub></td><td><img src="./assets/plate0/dots-6.svg" width="110" alt="Stage 6 of 7"><br><sub>6/7 · observed in use</sub></td></tr>
+<tr><td><strong>Assistant protocols</strong><br><sub>Working protocols that help assistants resume earlier tasks.</sub></td><td><img src="./assets/plate0/dots-6.svg" width="110" alt="Stage 6 of 7"><br><sub>6/7 · observed in use</sub></td></tr>
+<tr><td><strong>Agent routines</strong><br><sub>A group of assistants with scheduled routines and recorded runs.</sub></td><td><img src="./assets/plate0/dots-6.svg" width="110" alt="Stage 6 of 7"><br><sub>6/7 · observed in use</sub></td></tr>
+<tr><td><strong>Órbita</strong><br><sub>A creative research method applied to visual identity studies.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Transmutador</strong><br><sub>A method for turning creative references into proposals for review.</sub></td><td><img src="./assets/plate0/dots-5.svg" width="110" alt="Stage 5 of 7"><br><sub>5/7 · live</sub></td></tr>
+<tr><td><strong>Genesis 1–3–1</strong><br><sub>A daily plan with one outcome, three actions and one decision. Tested on sample tasks.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested · archived</sub></td></tr>
+<tr><td><a href="https://mateusabreu.vercel.app/mateus-os.html"><strong>AI Lab ↗</strong></a><br><sub>Small experiments to evaluate AI tools. The first round is complete.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested · on hold</sub></td></tr>
+<tr><td><strong>Laboratório de software</strong><br><sub>An independent software study with a simulator and documentation templates.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Treino de design</strong><br><sub>A design practice gallery with two interface exercises.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft</sub></td></tr>
+<tr><td><strong>Review queue</strong><br><sub>A draft process for organising and reviewing code contributions.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · archived</sub></td></tr>
+<tr><td><strong>Science · documentation</strong><br><sub>Research prototypes compare draft structures and editorial checks.</sub></td><td><img src="./assets/plate0/dots-3.svg" width="110" alt="Stage 3 of 7"><br><sub>3/7 · tested</sub></td></tr>
+<tr><td><strong>Science · música</strong><br><sub>A model of how catalogue revenue changes over time, using fictional data.</sub></td><td><img src="./assets/plate0/dots-2.svg" width="110" alt="Stage 2 of 7"><br><sub>2/7 · draft · on hold</sub></td></tr>
+<tr><td><strong>Science · arte</strong><br><sub>A research plan for spotting figurative shapes in natural stone.</sub></td><td><img src="./assets/plate0/dots-1.svg" width="110" alt="Stage 1 of 7"><br><sub>1/7 · idea</sub></td></tr>
+</table>
+
+</details>
+
 <sub>Idea → Draft → Tested → Integrated → Live → Observed in use → Maintained</sub>
+
+<sub>Stages are my assessment. Tests may use simulated examples. Live includes internal tools. Links may lead to a project description.</sub>
 
 ## Pl. 0 · Five notes on the figure
 
